@@ -128,7 +128,6 @@ header.nav { position: sticky; top: 0; z-index: 50; background: color-mix(in srg
 .card-links a { text-decoration: none; font-weight: 500; }
 .card-links a:hover { text-decoration: underline; }
 .card.feature { grid-column: span 2; background: linear-gradient(135deg, var(--accent-soft), var(--ground) 60%); }
-.card.wide { grid-column: span 2; }
 .card.feature h3 { font-size: clamp(28px, 3.4vw, 36px); }
 .card.feature p.big { font-size: 18.5px; color: var(--fg); max-width: 44em; }
 .snippet { display: flex; align-items: center; gap: 10px; background: var(--code-bg); color: var(--code-fg); border-radius: 8px; padding: 10px 10px 10px 14px; font: 400 13.5px/1.4 var(--mono); }
@@ -196,7 +195,7 @@ footer { border-top: 1px solid var(--line); padding-block: 28px; font-size: 14.5
 }
 @media (max-width: 720px) {
   .projects { grid-template-columns: 1fr; }
-  .card.feature, .card.wide { grid-column: auto; }
+  .card.feature { grid-column: auto; }
   .nav-actions .plain { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
